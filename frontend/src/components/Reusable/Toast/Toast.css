@@ -1,0 +1,30 @@
+.toast {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  background: #222;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  z-index: 9999;
+  opacity: 0.95;
+  animation: fadeIn 0.3s;
+}
+.toast-success {
+  background: #27ae60;
+}
+.toast-error {
+  background: #e74c3c;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 0.95;
+    transform: translateY(0);
+  }
+}

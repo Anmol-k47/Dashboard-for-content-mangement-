@@ -1,0 +1,17 @@
+/* Global dark bluish background */
+html, body, #root {
+  height: 100%;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0f17; /* match MUI theme background */
+}
+
+/* Optional: ensure app stretches to full height */
+#root {
+  min-height: 100vh;
+}
+
+

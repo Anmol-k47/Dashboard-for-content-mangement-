@@ -1,0 +1,189 @@
+/* --- 1. Root Variables for Easy Theming --- */
+:root {
+  --primary-color: #7c4dff;
+  --primary-color-dark: #6536ff;
+  --primary-rgb: 124, 77, 255;
+  --card-bg: #121826;
+  --text-dark: #e6eef9;
+  --text-light: #8ea0b5;
+  --border-radius-lg: 16px;
+  --border-radius-md: 12px;
+  --font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --transition-speed: 0.3s;
+}
+
+/* --- 2. Main Card Styling --- */
+.card {
+  width: 300px;
+  background: var(--card-bg);
+  border-radius: var(--border-radius-lg);
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  font-family: var(--font-family);
+  margin: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform var(--transition-speed) ease,
+              box-shadow var(--transition-speed) ease,
+              border-color var(--transition-speed) ease;
+}
+
+/* --- 3. Enhanced Hover State --- */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35), 0 0 24px rgba(var(--primary-rgb), 0.12);
+  border-color: rgba(124,77,255,0.35);
+}
+
+/* --- 4. Image Styling with Zoom Effect --- */
+.card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  /* A very slow, dramatic transition lasting 3 seconds. */
+  transition: transform 3s ease-in-out;
+}
+
+.card:hover .card-image {
+  transform: scale(1.1); /* Slightly more pronounced zoom */
+}
+
+/* --- 5. Content Container with Better Spacing --- */
+.card-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Ensures content fills the space */
+  gap: 12px; /* Modern way to space flex items */
+}
+
+/* --- 6. Refined Typography --- */
+.card-title {
+  color: var(--text-dark);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  position: relative;
+  padding-bottom: 8px; /* Space for the gradient underline */
+}
+
+/* Decorative gradient underline for the title */
+.card-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color) 0%, #ff8c42 100%);
+  border-radius: 3px;
+}
+
+.card-description {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  flex-grow: 1; /* Pushes the button to the bottom */
+}
+
+/* --- 7. Modernized Button --- */
+.card-button {
+  padding: 12px 20px;
+  background: linear-gradient(45deg, var(--primary-color), #00e5ff);
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: auto; /* Aligns to bottom if content is short */
+}
+
+.card-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(var(--primary-rgb), 0.3);
+}
+
+/* --- 8. Stylish Badge --- */
+.card-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(5px); /* Mini glass effect on the badge */
+  color: var(--primary-color);
+  padding: 5px 12px;
+  border-radius: 50px; /* Pill shape */
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: 1px solid var(--primary-color);
+}
+
+/* --- 9. Glassmorphism Overlay --- */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(10, 10, 10, 0.5); /* Semi-transparent background */
+  backdrop-filter: blur(8px); /* The "frosted glass" effect */
+  -webkit-backdrop-filter: blur(8px); /* For Safari */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.overlay-content {
+  background: rgba(30, 30, 30, 0.9); /* Dark, semi-transparent background */
+  color: #f0f0f0; /* Light text for contrast */
+  padding: 32px;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 800px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  font-size: 1.1rem;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.close-btn:hover {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  transform: rotate(90deg);
+}
+
+/* Optional for dashboard grid */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Center the cards for a nice grid */
+  padding: 16px;
+}

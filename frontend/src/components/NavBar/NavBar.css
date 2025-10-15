@@ -1,0 +1,17 @@
+.navbar {
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  color: rgba(255,255,255,0.82);
+  text-decoration: none;
+  margin-right: 16px;
+  transition: color .2s ease, opacity .2s ease;
+}
+
+.nav-link:hover {
+  color: #fff;
+  opacity: 1;
+}

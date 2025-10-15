@@ -1,0 +1,110 @@
+/* ...existing code... */
+.upload-content-container {
+  max-width: 900px;
+  margin: 32px auto;
+  background: #121826;
+  color: #e6eef9;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  padding: 32px;
+  transition: box-shadow 0.3s ease;
+}
+/* ...existing code... */
+
+.upload-content-container h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #e6eef9;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Form overrides to match dark theme */
+.upload-content-container .reusable-form {
+  max-width: 100%;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+.upload-content-container .reusable-form label {
+  color: #8ea0b5;
+}
+.upload-content-container .reusable-form input[type="text"],
+.upload-content-container .reusable-form input[type="url"],
+.upload-content-container .reusable-form input[type="checkbox"] {
+  padding: 10px 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 8px;
+  background: #0b0f17;
+  color: #e6eef9;
+}
+.upload-content-container .reusable-form input[type="text"]:focus,
+.upload-content-container .reusable-form input[type="url"]:focus {
+  border-color: #7c4dff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(124, 77, 255, 0.25);
+}
+
+.stream-section {
+  margin-bottom: 20px;
+  padding: 14px;
+  background: #121826;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.urls-section {
+  margin-top: 12px;
+}
+
+.url-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.url-row input[type="url"] {
+  flex: 2;
+}
+
+.url-row input[type="text"] {
+  flex: 1;
+}
+
+.url-row button {
+  background: linear-gradient(45deg, #7c4dff, #00e5ff);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 0.9rem;
+  transition: filter 0.2s ease;
+}
+
+.url-row button:hover {
+  filter: brightness(1.1);
+}
+
+.submit-btn {
+  background: linear-gradient(45deg, #7c4dff, #00e5ff);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 20px;
+  width: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(124, 77, 255, 0.25);
+}
+
+/* cleanup duplicate rules above */
