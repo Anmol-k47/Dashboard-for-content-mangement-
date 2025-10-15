@@ -1,4 +1,4 @@
-# 🎬 Professional Streaming Platform
+
 
 A modern, industry-standard streaming platform built with React and Node.js, featuring MongoDB Atlas integration and professional architecture.
 
