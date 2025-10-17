@@ -59,7 +59,7 @@ cp env.example .env
 4. Configure your environment variables in `.env`:
 ```env
 # MongoDB Atlas Connection (Required)
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/streaming-platform?retryWrites=true&w=majority
+MONGODB_URI=
 
 # Server Configuration
 PORT=5000
